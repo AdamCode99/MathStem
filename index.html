@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Science Behind GTA Physics</title>
+
+<style>
+:root{
+  --accent:#22c55e;
+  --bg:#0f172a;
+  --card:#111827;
+  --text:#e5e7eb;
+  --muted:#9ca3af;
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+
+html{
+  scroll-behavior:smooth; /* smooth scroll to sections */
+}
+
+body{
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.6;
+}
+
+header{
+  text-align:center;
+  padding:60px 20px 30px;
+}
+
+header h1{
+  font-size:2.6rem;
+  margin-bottom:10px;
+}
+
+header p{
+  color:var(--muted);
+}
+
+/* sticky navbar */
+nav{
+  position:sticky;
+  top:0;
+  z-index:1000;
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:10px;
+  padding:15px;
+  border-top:1px solid #1f2937;
+  border-bottom:1px solid #1f2937;
+  background:#020617;
+}
+
+nav button{
+  color:var(--text);
+  background:transparent;
+  border:none;
+  padding:8px 14px;
+  border-radius:6px;
+  font-size:.9rem;
+  cursor:pointer;
+  transition:.2s;
+}
+
+nav button:hover{
+  background:var(--accent);
+  color:#022c22;
+}
+
+main{
+  max-width:950px;
+  margin:auto;
+  padding:40px 20px;
+  display:grid;
+  gap:28px;
+}
+
+section{
+  background:var(--card);
+  padding:26px;
+  border-radius:10px;
+  border:1px solid #1f2937;
+}
+
+section h2{
+  margin-bottom:12px;
+  color:var(--accent);
+}
+
+section p{
+  margin-bottom:12px;
+}
+
+.image-placeholder{
+  margin-top:15px;
+  padding:30px;
+  text-align:center;
+  border:1px dashed #374151;
+  border-radius:8px;
+  color:var(--muted);
+  font-size:.9rem;
+}
+
+.video{
+  margin-top:15px;
+  position:relative;
+  padding-bottom:56.25%;
+  height:0;
+}
+
+.video iframe{
+  position:absolute;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  border-radius:8px;
+}
+
+.quiz-btn{
+  display:inline-block;
+  margin-top:12px;
+  background:var(--accent);
+  color:#022c22;
+  padding:10px 16px;
+  text-decoration:none;
+  border-radius:6px;
+  font-weight:600;
+}
+
+.quiz-btn:hover{
+  opacity:.85;
+}
+
+footer{
+  text-align:center;
+  padding:30px;
+  color:var(--muted);
+  font-size:.9rem;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>The Science Behind GTA Physics</h1>
+<p>How physics, computer science, and engineering create realistic video games</p>
+</header>
+
+<!-- These links scroll to sections on the SAME PAGE -->
+<!-- Navigation using buttons that scroll to sections -->
+<nav>
+<button onclick="scrollToSection('intro')">Intro</button>
+<button onclick="scrollToSection('comparison')">Physics Comparison</button>
+<button onclick="scrollToSection('development')">Game Development</button>
+<button onclick="scrollToSection('engine')">Physics Engine</button>
+<button onclick="scrollToSection('driving')">Driving</button>
+<button onclick="scrollToSection('flying')">Flying</button>
+<button onclick="scrollToSection('walking')">Walking</button>
+<button onclick="scrollToSection('documentary')">Documentary</button>
+<button onclick="scrollToSection('quiz')">Quiz</button>
+<button onclick="scrollToSection('sources')">Sources</button>
+</nav>
+
+<main>
+
+<section id="intro">
+<h2>Introduction</h2>
+<p>Grand Theft Auto (GTA) is known for its large open world and realistic gameplay. Driving cars, flying aircraft, and interacting with the environment feel believable because the game simulates real scientific principles.</p>
+<p>Rockstar Games built GTA using advanced engines that calculate physics such as gravity, motion, and collisions. These systems allow characters and objects to behave realistically.</p>
+</section>
+
+<section id="comparison">
+<h2>GTA Physics vs Real Physics</h2>
+<p>In the real world, motion follows laws like gravity, force, and momentum. These determine how objects move, accelerate, and collide.</p>
+<p>GTA simulates these ideas using computer calculations. The engine constantly calculates forces acting on objects to determine their motion.</p>
+<p>Although simplified, these simulations still represent real physics concepts used in science and engineering.</p>
+</section>
+
+<section id="development">
+<h2>Game Development</h2>
+<p>GTA is built using the Rockstar Advanced Game Engine (RAGE). This engine manages graphics, physics, AI, and player input.</p>
+<p>The main programming language used is C++. Developers may also use scripting languages like Lua or tools built with Python and JavaScript.</p>
+<p>Game development combines computer science, physics, and mathematics to build interactive environments.</p>
+</section>
+
+<section id="engine">
+<h2>Physics Engine</h2>
+<p>A physics engine controls how objects and characters move. GTA combines the RAGE engine with the Euphoria animation system.</p>
+<p>RAGE calculates movement, collisions, and object interactions. Euphoria simulates muscles and joints so characters react realistically when falling or stumbling.</p>
+</section>
+
+<section id="driving">
+<h2>Driving Physics</h2>
+<p>Driving in GTA simulates forces such as acceleration, braking, friction, and momentum.</p>
+<p>Pressing the accelerator applies forward force, while braking slows the vehicle. Tire friction affects turning and control.</p>
+<p>Vehicle crashes also cause damage that can reduce performance.</p>
+<img src="drift-car.gif" alt="Car drifting in GTA" style="width:100%; border-radius:8px; margin-top:12px;">
+</section>
+
+<section id="flying">
+<h2>Flying Physics</h2>
+<img src="plane-flight.gif" alt="Plane flying in GTA" style="width:100%; border-radius:8px; margin:10px 0;">
+<img src="helicopter-flight.gif" alt="Helicopter flying in GTA" style="width:100%; border-radius:8px; margin:10px 0;">
+<img src="boat-vehicle.gif" alt="Boat driving in GTA" style="width:100%; border-radius:8px; margin:10px 0;">
+<p>Aircraft in GTA follow the four main forces of flight: lift, drag, thrust, and weight.</p>
+<p>Lift keeps the plane in the air, thrust pushes it forward, drag slows it down, and gravity pulls it downward.</p>
+<p>The game uses pre-calculated aerodynamic data to simulate flight efficiently.</p>
+</section>
+
+<section id="walking">
+<h2>Walking and Running Physics</h2>
+<p>Characters use simulated skeleton systems made of joints and limbs. The Euphoria system calculates how the body reacts to forces.</p>
+<p>Characters can stumble, fall, or regain balance depending on the situation. The game also uses ragdoll physics for realistic impacts.</p>
+</section>
+
+<section id="documentary">
+<h2>Documentary</h2>
+<p>This video explains how physics and programming create realistic gameplay.</p>
+
+<div class="video">
+<div class="video">
+<iframe
+src="https://www.youtube.com/embed/IvcMT9IkQbc"
+title="GTA Physics Documentary"
+frameborder="0"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+allowfullscreen>
+</iframe>
+</div>
+</div>
+</section>
+
+<section id="quiz">
+<h2>Test Your Knowledge</h2>
+<p>Take this quiz to see what you learned about GTA physics and game development.</p>
+<a class="quiz-btn" href="https://forms.google.com" target="_blank">Take the Quiz</a>
+</section>
+
+<section id="sources">
+<h2>Sources</h2>
+<ul>
+<li>to, Contributors. “Euphoria.” GTA Wiki, Fandom, Inc., 2025, gta.fandom.com/wiki/Euphoria. Accessed 18 Feb. 2026.</li>
+<li>SirRoman1998. “Driving Practice in Gta to Real Life.” Gamespot.com, GameFAQs, 5 July 2014, gamefaqs.gamespot.com/boards/733724-grand-theft-auto-online/69585006. Accessed 18 Feb. 2026.</li>
+<li>‌SirRoman1998. “Driving Practice in Gta to Real Life.” Gamespot.com, GameFAQs, 5 July 2014, gamefaqs.gamespot.com/boards/733724-grand-theft-auto-online/69585006. Accessed 18 Feb. 2026.</li>
+<li>‌Street. “GTA 5: Street Racing with Realistic Physics Video.” ModDB, 24 Oct. 2015, www.moddb.com/mods/realistic-driving-v/videos/gta-5-street-racing-with-realistic-physics. Accessed 18 Feb. 2026.</li>
+<li>‌“GTA and Games Development Education - Access Creative College.” Access Creative College, 8 Dec. 2023, www.accesscreative.ac.uk/blog/gta-golden-era-of-games-development-education/. Accessed 18 Feb. 2026. </li>
+<li>‌Stephens, Ian. “How Flight Simulators Simulate Flight Physics (Flight Models Explained).” Fly Away Simulation, 8 Feb. 2026, flyawaysimulation.com/news/5002/. Accessed 18 Feb. 2026.</li>
+</ul>
+</section>
+
+</main>
+
+<footer>
+STEM Project • Science Behind GTA Physics
+</footer>
+
+<script>
+function scrollToSection(id){
+  const section = document.getElementById(id);
+  if(section){
+    section.scrollIntoView({behavior:'smooth'});
+  }
+}
+</script>
+
+</body>
+</html>
